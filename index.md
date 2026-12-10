@@ -83,7 +83,9 @@ first place.
 ## How long information is kept
 
 - Your blocklist and settings are kept until you change or delete them.
-- Blocked-call history is kept until you tap **Clear** on the History screen.
+- Blocked-call history is kept until you tap **Clear** on the History screen,
+  or, if you choose 30 or 90 days under **Keep blocked-call history** in
+  Setup, until it is older than that.
 - **Uninstalling BlokIt** deletes everything it stored on your phone. Copies in
   your Android backup are managed by Google and expire or can be deleted
   through your Google account.
