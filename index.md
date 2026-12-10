@@ -25,8 +25,6 @@ BlokIt asks for each permission only when you use the feature that needs it.
 You can refuse or remove any of them in your phone's settings. BlokIt keeps
 working, without that feature.
 
-### Android
-
 | What | Why BlokIt needs it |
 |---|---|
 | **Incoming call numbers** (as your "Caller ID & spam" app) | To compare each incoming number with your blocklist and decide whether to let the call ring, silence it or reject it. Android does not ask BlokIt about calls from your contacts. |
@@ -34,13 +32,6 @@ working, without that feature.
 | **Contacts** | To warn you if a number you are blocking belongs to one of your contacts, to show contact names, and for the optional *Callers not in your contacts* setting. |
 | **Phone state** | To know when a call has ended, so BlokIt can offer to block the caller. BlokIt does not listen to or record calls. |
 | **Notifications** | To tell you when a call was blocked, with buttons to allow the number or call back. |
-
-### iPhone
-
-| What | Why BlokIt needs it |
-|---|---|
-| **Call blocking and identification** | iOS receives your blocklist from BlokIt and blocks those numbers itself. iOS does not tell BlokIt who called. |
-| **SMS filtering** | For texts from senders who are not in your contacts, iOS gives BlokIt the **sender's number only**, so that texts from blocked numbers can go to Junk. BlokIt never sees the content of your messages. |
 
 ## What BlokIt stores
 
@@ -50,7 +41,7 @@ cannot read this storage. The database contains:
 - **Your blocklist and Always allow list:** numbers and patterns, plus any
   labels, notes, schedules and expiry times you add.
 - **Your settings**, such as your country and which blocking options are on.
-- **Blocked-call history** (Android only): the number, time, and reason for
+- **Blocked-call history:** the number, time, and reason for
   each call BlokIt blocked or silenced.
 
 BlokIt does not copy your call log or contacts into its database. It reads
