@@ -4,7 +4,7 @@ title: BlokIt Privacy Policy
 
 # BlokIt Privacy Policy
 
-**Effective date:** 10 December 2026
+**Effective date:** 17 December 2026
 
 BlokIt is a call blocker made by Hendrik Oosthuizen. This policy explains what
 information BlokIt uses, why, and where it is kept.
@@ -63,8 +63,10 @@ under your control:
   a new phone. Google handles these backups under
   [Google's privacy policy](https://policies.google.com/privacy). You can turn
   backup off in your phone's Settings, under Google › Backup.
-- **Export blocklist:** BlokIt can save your blocklist to a file. You choose
+- **Export blocklist:** BlokIt can save your blocklist and your settings,
+  such as your country and which blocking options are on, to a file. You choose
   where the file goes, for example your phone's storage or a cloud drive.
+  Importing the file adds its numbers back and restores those settings.
 - **Export blocked calls (CSV):** BlokIt can save your blocked-call history as
   a spreadsheet file, for example to report harassment. You choose where it
   goes and who you share it with.
